@@ -127,3 +127,8 @@ The game uses **two types of AI**:
 3. **Generate Content**: `python3 src/game/generate_content.py`
 
 **Embark on your dungeon adventure today!** 
+
+## Collaborators
+
+- Siya Vyas
+- Shreya Vyas
