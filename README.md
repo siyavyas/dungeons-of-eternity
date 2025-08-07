@@ -128,7 +128,7 @@ The game uses **two types of AI**:
 
 **Embark on your dungeon adventure today!** 
 
-## Collaborators
+## Contributers
 
 - Siya Vyas
 - Shreya Vyas
