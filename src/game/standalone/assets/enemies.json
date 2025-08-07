@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Goblin Shaman",
+    "emoji": "\ud83d\udc79",
+    "health": 90,
+    "max_health": 90,
+    "ai_level": "strategic",
+    "personality": "defensive",
+    "description": "A cunning goblin who uses dark magic",
+    "abilities": [
+      "Poison Dart",
+      "Healing Spell",
+      "Summon Minions"
+    ]
+  },
+  {
+    "name": "Goblin Shaman",
+    "emoji": "\ud83d\udc79",
+    "health": 90,
+    "max_health": 90,
+    "ai_level": "strategic",
+    "personality": "defensive",
+    "description": "A cunning goblin who uses dark magic",
+    "abilities": [
+      "Poison Dart",
+      "Healing Spell",
+      "Summon Minions"
+    ]
+  },
+  {
+    "name": "Goblin Shaman",
+    "emoji": "\ud83d\udc79",
+    "health": 90,
+    "max_health": 90,
+    "ai_level": "strategic",
+    "personality": "defensive",
+    "description": "A cunning goblin who uses dark magic",
+    "abilities": [
+      "Poison Dart",
+      "Healing Spell",
+      "Summon Minions"
+    ]
+  },
+  {
+    "name": "Skeleton Warrior",
+    "emoji": "\ud83d\udc80",
+    "health": 80,
+    "max_health": 80,
+    "ai_level": "strategic",
+    "personality": "balanced",
+    "description": "An undead warrior with centuries of combat experience",
+    "abilities": [
+      "Bone Throw",
+      "Sword Slash",
+      "Dark Magic"
+    ]
+  },
+  {
+    "name": "Skeleton Warrior",
+    "emoji": "\ud83d\udc80",
+    "health": 80,
+    "max_health": 80,
+    "ai_level": "strategic",
+    "personality": "balanced",
+    "description": "An undead warrior with centuries of combat experience",
+    "abilities": [
+      "Bone Throw",
+      "Sword Slash",
+      "Dark Magic"
+    ]
+  },
+  {
+    "name": "Goblin Shaman",
+    "emoji": "\ud83d\udc79",
+    "health": 90,
+    "max_health": 90,
+    "ai_level": "strategic",
+    "personality": "defensive",
+    "description": "A cunning goblin who uses dark magic",
+    "abilities": [
+      "Poison Dart",
+      "Healing Spell",
+      "Summon Minions"
+    ]
+  },
+  {
+    "name": "Skeleton Warrior",
+    "emoji": "\ud83d\udc80",
+    "health": 80,
+    "max_health": 80,
+    "ai_level": "strategic",
+    "personality": "balanced",
+    "description": "An undead warrior with centuries of combat experience",
+    "abilities": [
+      "Bone Throw",
+      "Sword Slash",
+      "Dark Magic"
+    ]
+  },
+  {
+    "name": "Ancient Dragon",
+    "emoji": "\ud83d\udc09",
+    "health": 120,
+    "max_health": 120,
+    "ai_level": "expert",
+    "personality": "aggressive",
+    "description": "A fearsome dragon that has lived for centuries",
+    "abilities": [
+      "Fire Breath",
+      "Wing Buffet",
+      "Tail Swipe"
+    ]
+  }
+]
